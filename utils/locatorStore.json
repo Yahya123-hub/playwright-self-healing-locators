@@ -1,0 +1,44 @@
+{
+  "loginButton": {
+    "primary": "#login-button",
+    "alternates": [
+      ".btn_action",
+      "input[type='submit']",
+      "//input[@value='Login']"
+    ]
+  },
+  "usernameField": {
+    "primary": "#user-name",
+    "alternates": [
+      "input[data-test='username']",
+      "//input[@placeholder='Username']"
+    ]
+  },
+  "passwordField": {
+    "primary": "#password",
+    "alternates": [
+      "input[data-test='password']",
+      "//input[@placeholder='Password']"
+    ]
+  },
+  "inventoryList": {
+    "primary": "[data-test='inventory-list']",
+    "alternates": [
+      ".inventory_list"
+    ]
+  },
+  "firstAddToCartButton": {
+    "primary": "#add-to-cart-sauce-labs-backpack",
+    "alternates": [
+      "[data-test='add-to-cart-sauce-labs-backpack']",
+      ".btn_inventory"
+    ]
+  },
+  "removeButton": {
+    "primary": "#remove-sauce-labs-backpack",
+    "alternates": [
+      ".btn_secondary",
+      "[data-test='remove-sauce-labs-backpack']"
+    ]
+  }
+}
